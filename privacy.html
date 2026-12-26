@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Redim 隐私政策 · Redim</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="index.html"><img width="44" height="44" alt="" src="icon.png">Redim</a>
+<nav><a href="index.html">App 支持</a><a href="privacy.html">隐私政策</a></nav></header>
+<main>
+<h1>Redim 隐私政策</h1>
+<p class="intro">更新于 2026 年 12 月 15 日</p>
+<h2>离线使用</h2>
+<p>Redim 无需注册。示例连接在这台 Mac 上运行。应用不含广告、跟踪或第三方分析 SDK，也不会将连接信息、命令或查询结果上传给开发者。</p>
+<h2>连接 Redis</h2>
+<p>Redim 会连接你指定的服务器。在集群和哨兵模式下，也会连接这些服务器返回的 Redis 节点，发送相应的身份验证信息和查询或编辑请求。打开自动重连后，新窗口会尝试上一次的连接。服务器由你或相应的服务提供方管理，其日志和保留规则由该方决定。非 TLS 连接不加密，请仅在可信的网络中使用。</p>
+<h2>本机存储</h2>
+<p>连接、收藏、查询和偏好设置保存在本机。点「保存并连接」时，Redis 和哨兵密码会以明文写入 library.json。请勿分享此文件。测试连接不会保存密码。打开或编辑旧连接时，应用可能会读取钥匙串中原有的密码。命令历史和最近查看记录仅保留在当前窗口。</p>
+<h2>复制与导出</h2>
+<p>当你主动复制或导出时，所选内容会写入系统剪贴板或你指定的文件。剪贴板可能通过系统功能与其他设备共享。请妥善管理导出文件和敏感内容。</p>
+<h2>删除与控制</h2>
+<p>清空密码并重新保存连接，即可从配置文件中删除密码。移除连接还会删除对应的收藏和已存查询，服务器数据和旧版钥匙串条目不受影响。关闭窗口会清除该窗口的历史。导出文件由你自行删除。</p>
+<h2>支持与更新</h2>
+<p>如果你主动联系支持，开发者将使用你提供的邮箱和问题描述来处理请求。你可以联系开发者申请删除相关邮件。政策变化时会更新本页和应用内说明。</p>
+<h2 lang="en">Privacy summary</h2>
+<p lang="en">Redim works without an account. It contains no ads or analytics and does not send your credentials, queries or results to the developer. Redis requests go to the servers you select and to the nodes discovered through Cluster or Sentinel, subject to their logging policies. Use TLS for encrypted connections. Profiles, favorites, saved queries and preferences are local. Saving a profile writes Redis and Sentinel passwords in plain text to the local library.json file. Testing a connection does not save credentials. Redim may read existing Keychain entries for older profiles. Remove a profile to delete its passwords, favorites and saved queries from the file. Older Keychain entries and exported files remain until you delete them separately. Clipboard content may sync through macOS. If you email support, your address and message are used to handle your request. You may request deletion by email.</p>
+</main>
+<footer id="contact"><h2>联系开发者 · Contact</h2>
+<p>请附上 Redim 版本、macOS 版本和复现步骤。请勿发送密码、连接地址或真实业务数据。</p>
+<p lang="en">For support or privacy questions, include your app and macOS versions. Omit all credentials and private data.</p>
+<a href="mailto:lingdu1988@gmail.com">lingdu1988@gmail.com</a></footer>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Redim 使用帮助 · Redim</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a href="index.html"><img width="44" height="44" alt="" src="icon.png">Redim</a>
+<nav><a href="index.html">App 支持</a><a href="privacy.html">隐私政策</a></nav></header>
+<main>
+<h1>Redim 使用帮助</h1>
+<p class="intro">在 Mac 上查询 Redis。从内置示例开始，无需登录或安装服务器。</p>
+<h2>第一次查询</h2>
+<p>在「示例连接」按 <kbd>⌘K</kbd> 输入 <code>user:1001:profile</code>。点 JSON 工具栏的准星，输入 <code>preferences.theme</code> 提取主题值。用 <code>user:*:profile</code> 批量查找，按 <kbd>⌘S</kbd> 保存这个查询。</p>
+<h2>为什么没有编辑按钮？</h2>
+<p>每个窗口默认只读。按 <kbd>⌥⌘E</kbd>，核对连接和库号后开启编辑。按 <kbd>⌥⌘N</kbd> 新建键，选中后按 <kbd>⌘E</kbd> 编辑，或按 <kbd>⌥⌘T</kbd> 设置过期时间。切换数据库会恢复只读。控制台始终只读。</p>
+<h2>连不上 Redis，或看不到键？</h2>
+<p>按 <kbd>⇧⌘N</kbd> 新建连接。检查主机、端口、数据库编号、用户名和 TLS 设置。连接局域网时请检查 macOS 的本地网络权限。请让管理员确认账号具有 SCAN、TYPE 和相应类型的读取权限。单机模式支持 Redis 和兼容 RESP2 的单一端点。</p>
+<p>集群模式需要 CLUSTER SHARDS 或 CLUSTER SLOTS 权限，仅使用 DB 0。哨兵模式需填写监控的主节点名称，哨兵和 Redis 的账号、密码分别填写。请确认本机可以访问节点返回的地址。</p>
+<h2>怎样一次加载更多键？</h2>
+<p>在「设置 → 查询 → 每批加载键数」中选择「自动」。Redim 会先显示首批约 1,000 个键，连接快时一次可加载约 20,000 个。慢连接、长键名或匹配结果较少时，每批数量会减少。普通列表和树形视图滚动到底部后会自动加载下一批。也可以在任意位置点键列表下方的「加载更多」。只想看某个目录时，右键目录选择「加载此节点的更多键」，当前查询、类型筛选和滚动位置都会保留。列表最多保留 50,000 个键或 32 MiB 的键名，达到上限后请缩小查询范围。</p>
+<h2>密码保存在哪里？</h2>
+<p>点「保存并连接」后，Redis 和哨兵密码会以明文写入本机的 <code>library.json</code>。请勿分享此文件。只点「测试连接」不会保存密码。清空密码并重新保存，或移除连接，即可从配置文件中删除密码。</p>
+<h2>遇到写入冲突怎么办？</h2>
+<p>按 <kbd>⇧⌘R</kbd> 重新加载当前值，核对内容后再编辑。如果网络中断且结果未知，先检查服务器上的值，避免重复写入。</p>
+<h2 lang="en">Quick start</h2>
+<p lang="en">Redim runs on macOS 14 or later. Try the offline sample with ⌘K and search for <code>user:1001:profile</code>. Use ⇧⌘N for your own server. Editing is off by default. Verify the connection and database before enabling it with ⌥⌘E.</p>
+</main>
+<footer id="contact"><h2>联系开发者 · Contact</h2>
+<p>请附上 Redim 版本、macOS 版本和复现步骤。请勿发送密码、连接地址或真实业务数据。</p>
+<p lang="en">For support or privacy questions, include your app and macOS versions. Omit all credentials and private data.</p>
+<a href="mailto:lingdu1988@gmail.com">lingdu1988@gmail.com</a></footer>
+</body>
+</html>
